@@ -1,6 +1,6 @@
 # Welcome to the NatureClickr wiki!
 
-This project is based off of Flickr.
+This project is based off of [Flickr](https://www.flickr.com/).
 
 NatureClickr is a website for users to upload and browse photos about nature.
 
