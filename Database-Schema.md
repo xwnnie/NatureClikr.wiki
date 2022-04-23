@@ -42,7 +42,7 @@
 * userId references Users table
 * photoId references Photos table
 
-#  Favs
+#  Faves
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
