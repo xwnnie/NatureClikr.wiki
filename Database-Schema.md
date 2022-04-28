@@ -30,6 +30,19 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+#  Faves
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+|userId|integer|not null|
+|photoId|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* userId references Users table
+* photoId references Photos table
+
+
+## BONUS
 #  Comments
 |column name | data type | details  |
 |------------|-----------|----------|
@@ -42,16 +55,6 @@
 * userId references Users table
 * photoId references Photos table
 
-#  Faves
-|column name | data type | details  |
-|------------|-----------|----------|
-|   id       | integer   | not null, primary key|
-|userId|integer|not null|
-|photoId|integer|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-* userId references Users table
-* photoId references Photos table
 
 
 
