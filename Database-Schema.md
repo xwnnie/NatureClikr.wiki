@@ -2,7 +2,9 @@
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
-| username | string(20) | unique, not null|
+| username | string(30) | unique, not null|
+| displayName | string(30) | not null|
+| location | string(255) | |
 |email|string|not null, unique|
 |password|string|not null|
 |created_at|datetime|not null|
@@ -14,14 +16,14 @@
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | name | string(255) | not null|
-| description | text ||
 | location | string(255) | |
-|url|string(255)|not null|
-|ownerId|integer|not null|
+| description | text ||
+|url|string(255)|not null, unique|
+|userId|integer|not null|
 |tagId|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* ownerId references Users table
+* userId references Users table
 * tagId references Tags table
 
 #  Tags
