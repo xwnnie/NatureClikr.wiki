@@ -14,6 +14,8 @@
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | name | string(255) | not null|
+| description | text ||
+| location | string(255) | |
 |url|string(255)|not null|
 |ownerId|integer|not null|
 |tagId|integer|not null|
