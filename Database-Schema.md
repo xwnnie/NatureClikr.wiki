@@ -42,8 +42,7 @@
 * photoId references Photos table
 
 
-## BONUS
-#  Comments
+#  BONUS: Comments
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
