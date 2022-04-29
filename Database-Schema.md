@@ -3,7 +3,7 @@
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | username | string(30) | unique, not null|
-| displayName | string(30) | not null|
+| display_name | string(30) | not null|
 | location | string(255) | |
 |email|string|not null, unique|
 |password|string|not null|
