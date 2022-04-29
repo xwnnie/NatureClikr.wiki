@@ -22,7 +22,9 @@
 | name | string(255) | not null|
 | location | string(255) | |
 | description | text ||
-|url|string(255)|not null, unique|
+|width|int|not null|
+|height|int|not null|
+|src|string(255)|not null|
 |userId|integer|not null|
 |tagId|integer|not null|
 |created_at|datetime|not null|
