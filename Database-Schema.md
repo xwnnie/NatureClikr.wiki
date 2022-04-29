@@ -1,5 +1,6 @@
 
-<img width="768" alt="natureclikr-diagram" src="https://user-images.githubusercontent.com/50897748/166066058-9bbef377-2fa7-4167-a1fe-f00a101e359f.png">
+<img width="635" alt="db-diagram" src="https://user-images.githubusercontent.com/50897748/166081308-204fbcec-42cc-4ef9-89a2-2d8c8d895b3e.png">
+
 
 
 
@@ -27,19 +28,10 @@
 |height|int|not null|
 |src|string(255)|not null|
 |userId|integer|not null|
-|tagId|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * userId references Users table
-* tagId references Tags table
 
-#  Tags
-|column name | data type | details  |
-|------------|-----------|----------|
-|   id       | integer   | not null, primary key|
-| name | string | not null, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
 
 #  Faves
 |column name | data type | details  |
