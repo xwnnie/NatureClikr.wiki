@@ -1,5 +1,7 @@
 
-<img width="635" alt="db-diagram" src="https://user-images.githubusercontent.com/50897748/166081308-204fbcec-42cc-4ef9-89a2-2d8c8d895b3e.png">
+<img width="638" alt="diagram" src="https://user-images.githubusercontent.com/50897748/166175372-51bb0cea-78b9-47a2-91c9-16cb338f634e.png">
+
+
 
 
 
@@ -24,24 +26,22 @@
 | name | string(255) | not null|
 | location | string(255) | |
 | description | text ||
-|width|int|not null|
-|height|int|not null|
-|src|string(255)|not null|
-|userId|integer|not null|
+|url|string(255)|not null|
+|ownerId|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* userId references Users table
+* ownerId references Users table
 
 
 #  Faves
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
-|userId|integer|not null|
+|faveUserId|integer|not null|
 |photoId|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* userId references Users table
+* faveUserId references Users table
 * photoId references Photos table
 
 
