@@ -1,5 +1,6 @@
 
-<img width="638" alt="diagram" src="https://user-images.githubusercontent.com/50897748/166175372-51bb0cea-78b9-47a2-91c9-16cb338f634e.png">
+
+<img width="608" alt="diagram2" src="https://user-images.githubusercontent.com/50897748/167036652-4cef926b-3afc-4fea-a4e7-7317f9c7221f.png">
 
 
 
@@ -45,7 +46,7 @@
 * photoId references Photos table
 
 
-#  BONUS: Comments
+#  Comments
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
