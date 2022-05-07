@@ -59,15 +59,6 @@
 * photoId references Photos table
 
 
-# BONUS: Tags
-|column name | data type | details  |
-|------------|-----------|----------|
-|   id       | integer   | not null, primary key|
-| name | string(30) | unique, not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-
 
 
 
