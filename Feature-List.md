@@ -16,22 +16,23 @@
 * logged in users can view all photos in their list of favorite
 * logged in users can remove any photos from their list of favorite 
 
+## 4. Comments
+* logged in users can view comments on photos
+* logged in users can post comments on photos
+* logged in users can delete their own comments
 
-## 4. Search
+
+## 5. Search
 * logged in users can search for photos by name
 * search gives links to relevant photo’s page
+
+## 6. AWS upload
+* All photos are saved in AWS server
 
 
 ## Bonus: 
 
-### 1. Comments
-* logged in users can view comments on photos
-* logged in users can post comments on photos
-* logged in users can update and delete their own comments
-
-### 2. tags
+### tags
 * logged in users can add tags to photos they’ve created
 * any user can view photo by tags when clicking on a tag
 
-### 3. AWS upload
-* All photos are saved in AWS server
